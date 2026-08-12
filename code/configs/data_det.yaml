@@ -1,0 +1,19 @@
+# YOLO 数据集配置文件
+# 古文字检测数据集
+#
+# 重要说明：YOLO 会自动将路径中的 "images" 替换为 "labels" 来定位标注文件，
+# 因此数据目录中必须保留 "images/" 命名约定。
+
+# 数据集根目录 (相对于此配置文件，即 project/data/)
+path: ../data/
+
+# 训练和验证图像路径 (相对于 path，必须包含 images/ 前缀)
+train: images/det/train  # 训练图像
+val: images/det/val    # 验证图像
+
+# 类别数量
+nc: 1  # 古文字
+
+# 类别名称
+names:
+  0: ancient_Chinese_characters   # 中国古代文字

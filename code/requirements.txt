@@ -1,0 +1,17 @@
+# 训练和推理依赖 (基于 PyTorch 2.6.0 + CUDA 12.6 环境)
+# 
+# PyTorch 基础包 (通常随镜像预装):
+#   torch, torchvision, numpy, opencv-python
+# 如未预装，请手动安装：
+#   pip install torch torchvision numpy opencv-python
+
+ultralytics==8.4.51
+Pillow
+scikit-learn
+pandas
+tqdm
+albumentations==2.0.8
+
+# 使用额外数据需安装 (如果使用 download_cropper.py):
+#   playwright (pip install playwright && playwright install chromium)
+#   requests
